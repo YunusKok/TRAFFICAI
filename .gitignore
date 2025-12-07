@@ -39,3 +39,9 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Private / Security
+firebaseConfig.js
+firebaseConfig.ts
+serviceAccountKey.json
+*.keystore
